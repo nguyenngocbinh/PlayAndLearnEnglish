@@ -43,7 +43,7 @@ This repository includes a GitHub Actions workflow (`.github/workflows/deploy.ym
 1. Go to your repository on GitHub.
 2. Navigate to **Settings → Pages**.
 3. Under **Source**, select **GitHub Actions**.
-4. Push to the `main` branch — the site will be live at `https://<username>.github.io/web_learning_english/`.
+4. Push to the `main` branch — the site will be live at `https://<username>.github.io/PlayAndLearnEnglish/`.
 
 ### Netlify
 
